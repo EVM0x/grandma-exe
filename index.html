@@ -12,7 +12,7 @@
     font-family: "Comic Sans MS", "Chalkboard SE", "Comic Neue", cursive;
     color: #fff;
     background:
-      repeating-linear-gradient(45deg, #7a0b0b 0 14px, #0b6b3a 14px 28px, #0b2b6b 28px 42px, #7a0b0b 42px 56px);
+      repeating-linear-gradient(45deg, #4a0a0a 0 16px, #0a3f24 16px 32px, #0a1a44 32px 48px, #4a0a0a 48px 64px);
     background-size: 200% 200%;
     animation: slide 12s linear infinite;
     overflow-x: hidden;
@@ -20,36 +20,36 @@
   }
   @keyframes slide { from { background-position: 0 0; } to { background-position: 200px 200px; } }
   #snow { position: fixed; inset: 0; pointer-events: none; z-index: 50; }
-  .wrap { position: relative; z-index: 10; max-width: 960px; margin: 0 auto; padding: 10px 12px 60px; }
+  .wrap { position: relative; z-index: 10; max-width: 1180px; margin: 0 auto; padding: 14px 18px 46px; }
   .marquee { overflow: hidden; white-space: nowrap; border: 3px dashed var(--gold); background: #000; color: var(--lime); padding: 6px 0; font-weight: bold; letter-spacing: 1px; }
   .marquee span { display: inline-block; padding-left: 100%; animation: marq 18s linear infinite; }
   @keyframes marq { to { transform: translateX(-100%); } }
   header { text-align: center; padding: 14px 0 4px; }
   h1 {
-    font-size: clamp(34px, 9vw, 74px);
+    font-size: clamp(34px, 7vw, 84px);
     margin: 0; line-height: .95; letter-spacing: 2px;
     text-shadow: 3px 3px 0 #000, -2px -2px 0 #00b3ff, 0 0 24px var(--hot);
     animation: hue 2.4s infinite linear, wiggle 1.6s ease-in-out infinite;
   }
   @keyframes hue { to { filter: hue-rotate(360deg); } }
   @keyframes wiggle { 0%,100% { transform: rotate(-1.6deg) } 50% { transform: rotate(1.6deg) } }
-  .sub { color: var(--gold); font-size: 18px; font-weight: bold; text-shadow: 2px 2px 0 #000; }
+  .sub { color: var(--gold); font-size: 20px; font-weight: bold; text-shadow: 2px 2px 0 #000; }
   .blink { animation: blink 1s steps(2, start) infinite; }
   @keyframes blink { to { visibility: hidden; } }
   .panel {
-    margin: 14px 0; padding: 16px; border-radius: 18px;
+    margin: 18px 0; padding: 22px 24px; border-radius: 22px;
     background: rgba(0,0,0,.78);
     border: 3px solid var(--cyan);
     box-shadow: 0 0 0 4px #000, 0 0 26px var(--purple) inset;
   }
-  .form { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: center; }
+  .form { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; justify-content: center; }
   input, select {
-    font-family: inherit; font-size: 18px; padding: 10px 14px; border-radius: 12px;
+    font-family: inherit; font-size: 20px; padding: 12px 16px; border-radius: 14px;
     border: 3px solid var(--hot); background: #12000a; color: #fff; outline: none;
   }
-  input { min-width: 210px; }
+  input { min-width: 300px; }
   button.go {
-    font-family: inherit; font-size: 20px; font-weight: bold; padding: 12px 22px; cursor: pointer;
+    font-family: inherit; font-size: 21px; font-weight: bold; padding: 14px 26px; cursor: pointer;
     color: #000; background: linear-gradient(180deg, var(--gold), #ff8a00);
     border: 3px solid #fff; border-radius: 999px;
     box-shadow: 0 0 0 3px #000, 0 6px 0 #9a4d00;
@@ -65,18 +65,18 @@
     box-shadow: 0 0 30px var(--lime);
     animation: wiggle 3s ease-in-out infinite;
   }
-  .sweater-frame svg, .sweater-frame img { display: block; width: min(340px, 78vw); height: auto; border-radius: 6px; }
+  .sweater-frame svg, .sweater-frame img { display: block; width: min(380px, 78vw); height: auto; border-radius: 6px; }
   .meta { flex: 1 1 260px; min-width: 240px; }
-  .meta h2 { margin: 0 0 6px; color: var(--gold); text-shadow: 2px 2px 0 #000; font-size: 26px; line-height: 1.05; }
-  .verdict { font-size: 18px; line-height: 1.35; }
+  .meta h2 { margin: 0 0 8px; color: var(--gold); text-shadow: 2px 2px 0 #000; font-size: 31px; line-height: 1.05; }
+  .verdict { font-size: 20px; line-height: 1.4; }
   .verdict::before { content: "👵 "; }
   .chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
-  .chip { font-size: 12px; padding: 4px 8px; border-radius: 999px; background: #000; border: 2px solid var(--cyan); color: var(--cyan); }
+  .chip { font-size: 13px; padding: 5px 10px; border-radius: 999px; background: #000; border: 2px solid var(--cyan); color: var(--cyan); }
   .swatch { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; display: inline-block; }
-  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 12px; }
   .gallery a { display: block; border: 2px solid var(--gold); border-radius: 8px; overflow: hidden; background: #000; }
   .gallery img { width: 100%; display: block; }
-  footer { text-align: center; font-size: 12px; color: #ffe; opacity: .95; text-shadow: 1px 1px 0 #000; }
+  footer { text-align: center; font-size: 14px; color: #ffe; opacity: .95; text-shadow: 1px 1px 0 #000; }
   .counter { font-family: monospace; background: #000; border: 2px solid var(--lime); color: var(--lime); padding: 2px 8px; border-radius: 4px; }
   .jingle { background: #000; color: var(--gold); border: 2px solid var(--gold); border-radius: 999px; padding: 6px 14px; font-family: inherit; cursor: pointer; }
   .new { background: var(--hot); color: #fff; font-weight: bold; padding: 2px 8px; border-radius: 6px; transform: rotate(-6deg); display: inline-block; animation: blink 1s steps(2,start) infinite; }
@@ -94,7 +94,7 @@
     <div class="sub">THE <span class="blink">ONE &amp; ONLY</span> UGLY SWEATER AGENT</div>
   </header>
 
-  <section class="panel">
+  <section class="panel" id="formPanel">
     <div class="form">
       <input id="name" maxlength="40" placeholder="Who's the victim?" value="">
       <select id="vibe">
@@ -107,6 +107,10 @@
       </select>
       <button class="go" id="knitBtn">KNIT ME A SWEATER 🔔</button>
     </div>
+  </section>
+
+  <section class="panel" id="loading" style="display:none">
+    <div class="loading"><span class="spin">🧶</span> grandma is knitting… <span id="loadSec" class="counter">0.0</span>s — calling KnitGPT through the Sprite connector</div>
   </section>
 
   <section class="panel" id="result" style="display:none">
@@ -158,6 +162,9 @@ async function knit() {
   const btn = document.getElementById('knitBtn');
   btn.disabled = true; btn.textContent = 'KNITTING… 🧶';
   document.getElementById('result').style.display = 'none';
+  const ld = document.getElementById('loading'); ld.style.display = 'block';
+  const t0 = performance.now();
+  const iv = setInterval(() => { document.getElementById('loadSec').textContent = ((performance.now()-t0)/1000).toFixed(1); }, 100);
   try {
     const r = await fetch('/api/knit', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({name, vibe})});
     const d = await r.json();
@@ -171,6 +178,7 @@ async function knit() {
     document.getElementById('result').style.display = 'block';
     loadGallery();
   } catch (e) { alert('grandma dropped her needles: ' + e); }
+  clearInterval(iv); ld.style.display = 'none';
   btn.disabled = false; btn.textContent = 'KNIT ME A SWEATER 🔔';
 }
 document.getElementById('knitBtn').onclick = knit;
