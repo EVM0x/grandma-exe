@@ -36,8 +36,8 @@ sparkle cursor. Ugly is the product.
 
 | file | what |
 | --- | --- |
-| `app/sweater.py` | stdlib HTTP server, connector LLM call, SVG knit engine, disk gallery |
-| `app/index.html` | the tacky front end |
+| `sweater.py` | stdlib HTTP server, connector LLM call, SVG knit engine, disk gallery |
+| `index.html` | the tacky front end |
 
 No third-party Python packages. Python 3.14 on the Sprite, stdlib only.
 
